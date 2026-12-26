@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="styles.css">
+<head>
+<body class="block">
+
+<h1 align="center">Contact Details</h1>
+<form on submit="return validatesForm()" align="center">
+Name:<input type="text" id="name"><br><br>
+E-mail:<input type="text" id="email"><br><br>
+Mobile.no:<input type="text" id="mobile"><br><br>
+Password:<input type="text" id="pass"><br><br>
+
+Gender<br>
+Male:<input type="radio" name="gen">
+Female:<input type="radio" name="gen">
+Other:<input type="radio" name="gen"><br><br>
+
+<button type="submit">submit</button>
+</form>
+
+<script>
+Function validateForm(){
+name=document.getElementById("name").value;
+if (name==="){
+return false
+}
+return true
+}
+</script>
+
+
+</body>
+</html>
